@@ -37,7 +37,7 @@ The objective is to develop practical Linux system administration and infrastruc
 | Client Environment | Ubuntu Linux VM |
 
 *Note: These are the currently established lab parameters. Additional configurations will be documented as they are verified.*
-👉 **[LAB pre configuration ](/Linux_Server_Administration_Lab/pre_configuration_server.md)**
+👉 **[LAB pre configuration ](/pre_configuration_server.md)**
 
 ## 4. Implementation Roadmap
 
